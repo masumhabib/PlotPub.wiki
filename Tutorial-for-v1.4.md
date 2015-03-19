@@ -66,20 +66,15 @@ opt.Colors = [0, 0, 0];   % [red, green, blue]
 opt.LineWidth = 2;        % line width
 opt.LineStyle = {'--'};   % line style: '-', ':', '--' etc
 ```
-
-<a href="http://masumhabib.com/wp-content/uploads/2014/09/plotLineStyle.png"><img class="aligncenter size-full wp-image-1317" src="http://masumhabib.com/wp-content/uploads/2014/09/plotLineStyle.png" alt="MQGv1.3: Line style" width="4514" height="2500" /></a>
-
+![MQGv1.4: Line style](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotLineStyle.png)
 See <code>plotLineStyle.m</code> for full source code. We can also change scale, axis limit, tick and grid:
-
 ```matlab
 opt.YScale = 'log';     % 'linear' or 'log'
 opt.YLim = [1E-3, 1E3]; % [min, max]
 opt.YTick = [1E-3, 1E-1, 1E1, 1E3]; %[tick1, tick2, .. ]
 opt.YGrid = 'on';       % 'on' or 'off'
 ```
-
-<a href="http://masumhabib.com/wp-content/uploads/2014/09/plotSimpleLog2.png"><img class="aligncenter size-full wp-image-1322" src="http://masumhabib.com/wp-content/uploads/2014/09/plotSimpleLog2.png" alt="MQGv1.3: Simple log scale" width="4560" height="2500" /></a>
-
+![MQGv1.4: Simple log scale](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotSimpleLog2.png)
 or create a log-log plot:
 
 ```matlab
@@ -90,8 +85,7 @@ opt.YTick = [1E-3, 1E-1, 1E1, 1E3]; %[tick1, tick2, .. ]
 opt.YGrid = 'on';       % 'on' or 'off'
 opt.XGrid = 'on';       % 'on' or 'off'
 ```
-
-<a href="http://masumhabib.com/wp-content/uploads/2014/09/plotSimpleLogLog.png"><img class="aligncenter size-full wp-image-1323" src="http://masumhabib.com/wp-content/uploads/2014/09/plotSimpleLogLog.png" alt="MQGv1.3: Simple log log" width="4560" height="2553" /></a>
+![MQGv1.4: Simple log log](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotSimpleLogLog.png)
 
 See <code>plotSimpleLog.m</code> and <code>plotSimpleLogLog.m</code> for full source code.
 
@@ -128,7 +122,7 @@ setPlotProp(opt);
 ```
 
 result:
-<a href="http://masumhabib.com/wp-content/uploads/2014/09/plotMultiple.png"><img class="aligncenter size-full wp-image-1319" src="http://masumhabib.com/wp-content/uploads/2014/09/plotMultiple.png" alt="MQGv1.3: Multiple plots" width="4514" height="2500" /></a>
+![MQGv1.4: Multiple plots](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotMultiple.png)
 
 The full source is given in <code>plotMultiple.m</code>. We can change the linestyle, color etc and add a legend:
 
@@ -146,7 +140,7 @@ opt.MarkerSpacing = [15, 15, 15];
 opt.Legend = {'\theta = 0^o', '\theta = 45^o', '\theta = 90^o'}; % legends
 ```
 
-<a href="http://masumhabib.com/wp-content/uploads/2014/09/plotMarkers.png"><img class="aligncenter size-full wp-image-1318" src="http://masumhabib.com/wp-content/uploads/2014/09/plotMarkers.png" alt="MQGv1.3: Multiple plots markers" width="4514" height="2500" /></a>
+![MQGv1.4: Multiple plots markers](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotMarkers.png)
 
 Here, <code>opt.Colors(1,:)</code>, <code>opt.LineWidth(1)</code> and <code>opt.LineStyle{1}</code> set properties of data set 1 and so on. The full source is given in <code>plotMarkers.m</code>.
 
@@ -156,7 +150,11 @@ By default, <code>plotPub</code> creates figures with 6in x 2.5in box size. You 
 opt.BoxDim = [7, 3]; %[width, height] in inches
 ```
 
-This code creates a figure with 7in x 3in box.<a href="http://masumhabib.com/wp-content/uploads/2014/09/plotSize.png"><img class="aligncenter size-full wp-image-1324" src="http://masumhabib.com/wp-content/uploads/2014/09/plotSize.png" alt="MQGv1.3: Size" width="5114" height="2500" /></a>See <code>plotSize.m</code> for more details.
+This code creates a figure with 7in x 3in box.
+
+![MQGv1.4: Size](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotSize.png)
+
+See <code>plotSize.m</code> for more details.
 
 You can also load a previously saved MATLAB fig file and export it using <code>setPlotProp</code>:
 
