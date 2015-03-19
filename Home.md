@@ -1,10 +1,7 @@
 Welcome to the PlotPub wiki!
 
-PlotPub
--------
-
-<h4>Publication quality graphs in MATLAB.</h4>
-
+<h4>PlotPub: Publication quality graphs in MATLAB.</h4>
+-------------------------------------------------------
 MATLAB is an excellent tool. It is equally popular among students, researchers and professors. If you use MATLAB for your project/research, you probably know that it is not easy to create publication quality graphs (PQGs) using MATLAB. You will have to call a billion <code>set</code> and <code>get</code> functions to create a decent plot with desired height, width, fonts, line width, color etc. Here, I present PlotPub which is a set of MATLAB functions that allows you to modify almost all aspects of MATLAB figures and export PQGs using one function call and a simple structure.
 
 <h4>Installation</h4>
