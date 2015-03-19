@@ -12,7 +12,7 @@ where, <code>opt</code> is the options structure that controls the figure proper
 
 Let us walk you through an example. Assume that we have data for 3 cycle of a 50 Hz AC voltage signal:
 
-[matlab]
+```matlab
 clear all;
 
 %% lets plot 3 cycles of 50Hz AC voltage
@@ -28,7 +28,7 @@ v = Vm*sin(th+phi);
 % plot it
 figure;
 plot(t*1E3, v);
-[/matlab]
+```
 
 where, <code>f</code> is the frequency, <code>Vm</code> is the peak voltage, <code>t</code> is time and <code>v</code> is the AC voltage signal. Result? An utterly ugly looking figure punching at your face:
 
@@ -36,26 +36,26 @@ where, <code>f</code> is the frequency, <code>Vm</code> is the peak voltage, <co
 
 Now, let us add some spices. Let us set the labels:
 
-[matlab]
+```matlab
 % change settings
 opt = [];
 opt.XLabel = 'Time, t (ms)';   % xlabel
 opt.YLabel = 'Voltage, V (V)'; % ylabel
-[/matlab]
+```
 
 If we want to save the plot in a file, we have to assign a file name:
 
-[matlab]
+```matlab
 % Save? comment the following line if you do not want to save
 opt.FileName = 'plotSimple1.png';
-[/matlab]
+```
 
 Finally, call the <code>setPlotProp</code> function to apply the settings and export it:
 
-[matlab]
+```matlab
 % apply the settings
 setPlotProp(opt);
-[/matlab]
+```
 
 The resulting plot should look like:
 
@@ -65,35 +65,35 @@ The full source code for this plot, <code>plotSimple.m</code>, can be found insi
 
 We can change color, linewidth, linestyle etc:
 
-[matlab]
+```matlab
 opt.Colors = [0, 0, 0];   % [red, green, blue]
 opt.LineWidth = 2;        % line width
 opt.LineStyle = {'--'};   % line style: '-', ':', '--' etc
-[/matlab]
+```
 
 <a href="http://masumhabib.com/wp-content/uploads/2014/09/plotLineStyle.png"><img class="aligncenter size-full wp-image-1317" src="http://masumhabib.com/wp-content/uploads/2014/09/plotLineStyle.png" alt="MQGv1.3: Line style" width="4514" height="2500" /></a>
 
 See <code>plotLineStyle.m</code> for full source code. We can also change scale, axis limit, tick and grid:
 
-[matlab]
+```matlab
 opt.YScale = 'log';     % 'linear' or 'log'
 opt.YLim = [1E-3, 1E3]; % [min, max]
 opt.YTick = [1E-3, 1E-1, 1E1, 1E3]; %[tick1, tick2, .. ]
 opt.YGrid = 'on';       % 'on' or 'off'
-[/matlab]
+```
 
 <a href="http://masumhabib.com/wp-content/uploads/2014/09/plotSimpleLog2.png"><img class="aligncenter size-full wp-image-1322" src="http://masumhabib.com/wp-content/uploads/2014/09/plotSimpleLog2.png" alt="MQGv1.3: Simple log scale" width="4560" height="2500" /></a>
 
 or create a log-log plot:
 
-[matlab]
+```matlab
 opt.YScale = 'log';     % 'linear' or 'log'
 opt.XScale = 'log';     % 'linear' or 'log'
 opt.YLim = [1E-3, 1E3]; % [min, max]
 opt.YTick = [1E-3, 1E-1, 1E1, 1E3]; %[tick1, tick2, .. ]
 opt.YGrid = 'on';       % 'on' or 'off'
 opt.XGrid = 'on';       % 'on' or 'off'
-[/matlab]
+```
 
 <a href="http://masumhabib.com/wp-content/uploads/2014/09/plotSimpleLogLog.png"><img class="aligncenter size-full wp-image-1323" src="http://masumhabib.com/wp-content/uploads/2014/09/plotSimpleLogLog.png" alt="MQGv1.3: Simple log log" width="4560" height="2553" /></a>
 
@@ -101,7 +101,7 @@ See <code>plotSimpleLog.m</code> and <code>plotSimpleLogLog.m</code> for full so
 
 Creating multiple plots in a single set of axes is also easy:
 
-[matlab]
+```matlab
 % generate the signal
 t = [0:0.0001:3/f];
 th = 2*pi*f*t;
@@ -129,14 +129,14 @@ opt.FileName = 'plotMultiple.png';
 
 % apply the settings
 setPlotProp(opt);
-[/matlab]
+```
 
 result:
 <a href="http://masumhabib.com/wp-content/uploads/2014/09/plotMultiple.png"><img class="aligncenter size-full wp-image-1319" src="http://masumhabib.com/wp-content/uploads/2014/09/plotMultiple.png" alt="MQGv1.3: Multiple plots" width="4514" height="2500" /></a>
 
 The full source is given in <code>plotMultiple.m</code>. We can change the linestyle, color etc and add a legend:
 
-[matlab]
+```matlab
 opt.XLim = [0, 80];            % [min, max]
 opt.Colors = [                 % three colors for three data set
     1,      0,       0;        % data set 1
@@ -148,7 +148,7 @@ opt.LineStyle = {'-', '-', '-'}; % three line styles
 opt.Markers = {'o', '', 's'};
 opt.MarkerSpacing = [15, 15, 15];
 opt.Legend = {'\theta = 0^o', '\theta = 45^o', '\theta = 90^o'}; % legends
-[/matlab]
+```
 
 <a href="http://masumhabib.com/wp-content/uploads/2014/09/plotMarkers.png"><img class="aligncenter size-full wp-image-1318" src="http://masumhabib.com/wp-content/uploads/2014/09/plotMarkers.png" alt="MQGv1.3: Multiple plots markers" width="4514" height="2500" /></a>
 
@@ -156,15 +156,15 @@ Here, <code>opt.Colors(1,:)</code>, <code>opt.LineWidth(1)</code> and <code>opt.
 
 By default, <code>plotPub</code> creates figures with 6in x 2.5in box size. You can easily change the figure size using the following code.
 
-[matlab]
+```matlab
 opt.BoxDim = [7, 3]; %[width, height] in inches
-[/matlab]
+```
 
 This code creates a figure with 7in x 3in box.<a href="http://masumhabib.com/wp-content/uploads/2014/09/plotSize.png"><img class="aligncenter size-full wp-image-1324" src="http://masumhabib.com/wp-content/uploads/2014/09/plotSize.png" alt="MQGv1.3: Size" width="5114" height="2500" /></a>See <code>plotSize.m</code> for more details.
 
 You can also load a previously saved MATLAB fig file and export it using <code>setPlotProp</code>:
 
-[matlab]
+```matlab
 clear all;
 
 % load previously generated fig file
@@ -181,4 +181,4 @@ opt.FileName = 'plotSize.png';
 
 % apply
 setPlotProp(opt);
-[/matlab]
+```
