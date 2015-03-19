@@ -1,10 +1,9 @@
 To create a beautiful figure using PlotPub, all you need to know is how to use the set-plot-properties (<code>setPlotProp</code>) function. It has the following syntax:
-
 ```matlab
 function h = setPlotProp(opt, hfig)
 ```
-
 where, <code>opt</code> is the options structure that controls the figure properties and <code>hfig</code> is figure handle.
+
 
 Let us walk you through an example. Assume that we have data for 3 cycle of a 50 Hz AC voltage signal:
 ```matlab
@@ -24,10 +23,9 @@ v = Vm*sin(th+phi);
 figure;
 plot(t*1E3, v);
 ```
-
 where, <code>f</code> is the frequency, <code>Vm</code> is the peak voltage, <code>t</code> is time and <code>v</code> is the AC voltage signal. Result? An utterly ugly looking figure punching at your face:
-
 <a href="http://masumhabib.com/wp-content/uploads/2014/09/ugly.png"><img class="aligncenter size-full wp-image-1325" src="http://masumhabib.com/wp-content/uploads/2014/09/ugly.png" alt="MQGv1.3: ugly"/></a>
+
 
 Now, let us add some spices. Let us set the labels:
 
