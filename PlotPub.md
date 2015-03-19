@@ -1,4 +1,4 @@
-<h4>PlotPub: Publication quality graphs in MATLAB.</h4>
+<h4>Publication quality graphs in MATLAB</h4>
 -------------------------------------------------------
 PlotPub is a MATLAB library for creating publication quality figures 
 using MATLAB. It provides you a class and a set of functions for controlling
