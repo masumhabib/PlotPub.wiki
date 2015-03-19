@@ -55,8 +55,7 @@ setPlotProp(opt);
 
 The resulting plot should look like:
 
-![](https://github.com/masumhabib/PlotPub/blob/master/examples/plotSimple1.png)
-<a href="http://masumhabib.com/wp-content/uploads/2014/09/plotSimple1.png"><img class="aligncenter size-full wp-image-1321" src="http://masumhabib.com/wp-content/uploads/2014/09/plotSimple1.png" alt="MQGv1.3: Simple plot" width="4514" height="2500" /></a>
+![MQGv1.3: Simple plot](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotSimple1.png)
 
 The full source code for this plot, <code>plotSimple.m</code>, can be found inside the <code>examples</code> folder.
 
