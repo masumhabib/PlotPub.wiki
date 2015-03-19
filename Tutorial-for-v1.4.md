@@ -7,7 +7,6 @@ function h = setPlotProp(opt, hfig)
 where, <code>opt</code> is the options structure that controls the figure properties and <code>hfig</code> is figure handle.
 
 Let us walk you through an example. Assume that we have data for 3 cycle of a 50 Hz AC voltage signal:
-
 ```matlab
 clear all;
 
