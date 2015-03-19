@@ -34,6 +34,7 @@ Now, let us add some spices. Let us set the labels:
 opt = [];
 opt.XLabel = 'Time, t (ms)';   % xlabel
 opt.YLabel = 'Voltage, V (V)'; % ylabel
+opt.Title = "Voltage as a function of time"; % title
 ```
 
 If we want to save the plot in a file, we have to assign a file name:
@@ -56,6 +57,7 @@ The resulting plot should look like:
 
 The full source code for this plot, <code>plotSimple.m</code>, can be found inside the <code>examples</code> folder.
 
+
 We can change color, linewidth, linestyle etc:
 
 ```matlab
@@ -64,7 +66,9 @@ opt.LineWidth = 2;        % line width
 opt.LineStyle = {'--'};   % line style: '-', ':', '--' etc
 ```
 ![MQGv1.4: Line style](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotLineStyle.png)
+
 See <code>plotLineStyle.m</code> for full source code. We can also change scale, axis limit, tick and grid:
+
 ```matlab
 opt.YScale = 'log';     % 'linear' or 'log'
 opt.YLim = [1E-3, 1E3]; % [min, max]
@@ -82,6 +86,7 @@ opt.YTick = [1E-3, 1E-1, 1E1, 1E3]; %[tick1, tick2, .. ]
 opt.YGrid = 'on';       % 'on' or 'off'
 opt.XGrid = 'on';       % 'on' or 'off'
 ```
+
 ![MQGv1.4: Simple log log](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotSimpleLogLog.png)
 
 See <code>plotSimpleLog.m</code> and <code>plotSimpleLogLog.m</code> for full source code.
@@ -119,6 +124,7 @@ setPlotProp(opt);
 ```
 
 result:
+
 ![MQGv1.4: Multiple plots](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotMultiple.png)
 
 The full source is given in <code>plotMultiple.m</code>. We can change the linestyle, color etc and add a legend:
@@ -141,6 +147,7 @@ opt.Legend = {'\theta = 0^o', '\theta = 45^o', '\theta = 90^o'}; % legends
 
 Here, <code>opt.Colors(1,:)</code>, <code>opt.LineWidth(1)</code> and <code>opt.LineStyle{1}</code> set properties of data set 1 and so on. The full source is given in <code>plotMarkers.m</code>.
 
+
 By default, <code>plotPub</code> creates figures with 6in x 2.5in box size. You can easily change the figure size using the following code.
 
 ```matlab
@@ -152,6 +159,7 @@ This code creates a figure with 7in x 3in box.
 ![MQGv1.4: Size](https://github.com/masumhabib/PlotPub/blob/v1.4/examples/plotSize.png)
 
 See <code>plotSize.m</code> for more details.
+
 
 You can also load a previously saved MATLAB fig file and export it using <code>setPlotProp</code>:
 
