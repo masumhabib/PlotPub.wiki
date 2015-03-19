@@ -34,7 +34,7 @@ Now, let us add some spices. Let us set the labels:
 opt = [];
 opt.XLabel = 'Time, t (ms)';   % xlabel
 opt.YLabel = 'Voltage, V (V)'; % ylabel
-opt.Title = "Voltage as a function of time"; % title
+opt.Title = 'Voltage as a function of time'; % title
 ```
 
 If we want to save the plot in a file, we have to assign a file name:
