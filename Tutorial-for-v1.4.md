@@ -28,7 +28,7 @@ plot(t*1E3, v);
 
 where, <code>f</code> is the frequency, <code>Vm</code> is the peak voltage, <code>t</code> is time and <code>v</code> is the AC voltage signal. Result? An utterly ugly looking figure punching at your face:
 
-<a href="http://masumhabib.com/wp-content/uploads/2014/09/ugly.png"><img class="aligncenter size-full wp-image-1325" src="http://masumhabib.com/wp-content/uploads/2014/09/ugly.png" alt="MQGv1.3: ugly" width="560" height="420" /></a>
+<a href="http://masumhabib.com/wp-content/uploads/2014/09/ugly.png"><img class="aligncenter size-full wp-image-1325" src="http://masumhabib.com/wp-content/uploads/2014/09/ugly.png" alt="MQGv1.3: ugly"/></a>
 
 Now, let us add some spices. Let us set the labels:
 
