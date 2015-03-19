@@ -4,9 +4,9 @@
 
 To create a beautiful figure using PlotPub, all you need to know is how to use the set-plot-properties (<code>setPlotProp</code>) function. It has the following syntax:
 
-<code>
+```matlab
 function h = setPlotProp(opt, hfig)
-</code>
+```
 
 where, <code>opt</code> is the options structure that controls the figure properties and <code>hfig</code> is figure handle.
 
