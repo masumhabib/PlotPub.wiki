@@ -1,7 +1,7 @@
 Welcome to the PlotPub wiki!
 
 PlotPub
-=======
+-------
 
 <h4>Publication quality graphs in MATLAB.</h4>
 
