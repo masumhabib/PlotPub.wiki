@@ -19,9 +19,7 @@ where, I assume that you put PlotPub-master in <code>D:/MATLAB</code> folder. Th
 
 <h5>Tutorial</h5>
 <hr />
-For v1.x branch, see this page.
+* [Tutorial for v1.4](https://github.com/masumhabib/PlotPub/wiki/Tutorial-for-v1.4)
 
 <h5>Reference</h5>
 <hr />
-
-Please see the <a href="http://masumhabib.com/publication-quality-graphs-matlab">project page</a>.
