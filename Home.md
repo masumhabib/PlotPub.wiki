@@ -1,10 +1,15 @@
-Welcome to the PlotPub wiki!
-
 <h4>PlotPub: Publication quality graphs in MATLAB.</h4>
 -------------------------------------------------------
-MATLAB is an excellent tool. It is equally popular among students, researchers and professors. If you use MATLAB for your project/research, you probably know that it is not easy to create publication quality graphs (PQGs) using MATLAB. You will have to call a billion <code>set</code> and <code>get</code> functions to create a decent plot with desired height, width, fonts, line width, color etc. Here, I present PlotPub which is a set of MATLAB functions that allows you to modify almost all aspects of MATLAB figures and export PQGs using one function call and a simple structure.
+PlotPub is a MATLAB library for creating publication quality figures 
+using MATLAB. It provides you a class and a set of functions for controlling
+every aspect of a MATLAB figure. The Plot class provides a simple and 
+elegant object oriented programming interface for manipulating MATLAB figures.
+On the other hand, setPlotProp function gives you the option for procedural
+programming. 
 
-<h4>Installation</h4>
+<h4>Documentation</h4>
+<hr />
+<h5>Installation</h5>
 <hr />
 Download and extract the zip file from the link given above. Install PlotPub using any one of the three possible ways: (1) copy all the *.m files inside the <code>lib</code> folder to either your MATLAB path or (2) copy those files to your current project folder or (3) put plotPub-master in any convenient folder and add the following line in your MATLAB code:
 
@@ -12,6 +17,11 @@ Download and extract the zip file from the link given above. Install PlotPub usi
 
 where, I assume that you put PlotPub-master in <code>D:/MATLAB</code> folder. The sample codes can be found inside the <code>examples</code> folder.
 
-<h4>Documentation</h4>
+<h5>Tutorial</h5>
 <hr />
+For v1.x branch, see this page.
+
+<h5>Reference</h5>
+<hr />
+
 Please see the <a href="http://masumhabib.com/publication-quality-graphs-matlab">project page</a>.
